@@ -1,0 +1,29 @@
+{
+  "name": "py-cheatsheet",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Python cheatsheet with a Pyodide playground, in the Bit Lab style.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check:snippets": "node scripts/check-snippets.mjs"
+  },
+  "dependencies": {
+    "@codemirror/commands": "^6.0.0",
+    "@codemirror/lang-python": "^6.2.1",
+    "@codemirror/language": "^6.0.0",
+    "@codemirror/state": "^6.0.0",
+    "@codemirror/view": "^6.0.0",
+    "@lezer/highlight": "^1.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
