@@ -1228,5 +1228,5 @@ export const PLAYGROUND = {
   group: 'run',
   icon: 'M6 4l14 8-14 8V4Z',
   title: 'Playground',
-  lead: 'Real Python 3, running in your browser. Press Run or Ctrl + Enter. numpy and matplotlib load on first import.',
+  lead: 'Real Python 3, running in your browser with [Pyodide](https://pyodide.org) (CPython compiled to WebAssembly). Press Run or Ctrl + Enter. numpy and matplotlib load on first import. It is sandboxed with no network access, so `requests`, sockets and web calls won\'t work.',
 };
