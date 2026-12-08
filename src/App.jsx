@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import Sidebar from './components/Sidebar.jsx';
 import SectionView from './components/SectionView.jsx';
 import RichText from './components/RichText.jsx';
+import FullscreenButton from './components/FullscreenButton.jsx';
 import Playground from './playground/Playground.jsx';
 import { SECTIONS, PLAYGROUND } from './content/sections.js';
 
@@ -66,6 +67,7 @@ export default function App() {
             </svg>
             <span className="cap">Python fundamentals cheatsheet</span>
           </div>
+          <FullscreenButton />
         </header>
 
         <div className="section-intro">

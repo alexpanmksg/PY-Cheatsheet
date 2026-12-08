@@ -115,6 +115,20 @@
     background: var(--bg-sidebar);
   }
 
+  /* Full screen: icon only, kept on the header row at the top right */
+  .panel-header {
+    flex-wrap: nowrap;
+  }
+  .fsbtn {
+    width: 44px;
+    padding: 0;
+    justify-content: center;
+    flex: 0 0 auto;
+  }
+  .fsbtn-label {
+    display: none;
+  }
+
   /* ---- Content tweaks ---- */
   .h2 {
     font-size: 34px;
